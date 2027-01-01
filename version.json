@@ -1,1 +1,1 @@
-{"ver": "1.4.0", "notes": "تحديث البرنامج من جواه بنسخة احتياطية قبله ومراجعة للبيانات بعده.", "files": {"FoodPOS-Setup.exe": "1f64d46e05f3b6ff98c53180e767ad1ce1291395603d1e8b363541ab496af37f", "FoodPOS-Portable.exe": "63efc2030dd62aaddbc10607d323ae7e73ab911940e9e4912b75be12c832acfc"}}
+{"ver": "1.4.1", "notes": "إصلاح الفواتير اللي كانت بتطلع رموز، وورقة تجربة للطابعة من الإعدادات.", "files": {"FoodPOS-Setup.exe": "1f64d46e05f3b6ff98c53180e767ad1ce1291395603d1e8b363541ab496af37f", "FoodPOS-Portable.exe": "63efc2030dd62aaddbc10607d323ae7e73ab911940e9e4912b75be12c832acfc"}}
